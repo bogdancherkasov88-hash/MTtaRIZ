@@ -1,0 +1,34 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Lab5</title>
+        <style>
+            table {
+                border-collapse: collapse; 
+                margin: 20px; 
+            }
+
+            td {
+                border: 1px solid black; 
+                padding: 15px;          
+                width: 50px;          
+                height: 50px;         
+                text-align: center;    
+                font-size: 24px;    
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Lab5</h1>
+        <table>
+            <tbody>
+                <tr th:each="row : ${board}">
+                    <td th:each="cell : ${row}">
+                        <span th:text="${cell}"></span>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
+</html>
